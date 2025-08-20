@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20250818</CreaDate><CreaTime>15443100</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20250818" Time="154431">Reclassify D:\DA\Test\FruitRecomendSystem\Data\FinalData\songma_phh2o.tif Value "51 55 2;55 57 3;57 59 4;59 64 5" D:\DA\Test\FruitRecomendSystem\re_phh2o DATA</Process></lineage></DataProperties></Esri></metadata>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20250818</CreaDate><CreaTime>15501100</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\RasterCalculator" Date="20250818" Time="155011">RasterCalculator "("re_soc"+"re_silt"+"re_sand"+"re_phh2o"+"re_cec"+"re_clay"+"re_bdod") / 7" D:\DA\Test\FruitRecomendSystem\Final</Process></lineage></DataProperties></Esri></metadata>
